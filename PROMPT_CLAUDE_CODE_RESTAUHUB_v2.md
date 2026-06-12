@@ -30,7 +30,7 @@ Une PWA (Progressive Web App) tout-en-un avec une base de données centrale uniq
 2. **Full ownership** des données clients — le restaurateur en est propriétaire absolu
 3. **Mode hors-ligne natif** — la caisse fonctionne sans internet
 4. **Conformité intégrée** — NF525 (caisse) et HCR (RH) vérifiés automatiquement
-5. **Prix fixe prévisible** — pas de coût variable caché
+5. **Prix fixe prévisible** — abonnement à 200€/mois, pas de coût variable caché
 6. **Interface 100% en français** — labels, messages d'erreur, dates, formats numériques
 7. **Zéro bug bloquant** — tout état non implémenté affiche un placeholder, jamais une erreur
 
