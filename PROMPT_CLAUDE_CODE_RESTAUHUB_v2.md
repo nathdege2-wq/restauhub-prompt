@@ -60,7 +60,7 @@ tailwindcss@3.4.7
 postcss@8.4.40
 autoprefixer@10.4.19
 
-# shadcn/ui — installer via CLI : npx shadcn-ui@latest init
+# shadcn/ui — installer via CLI : npx shadcn@latest init
 # Composants shadcn à installer : button, card, dialog, dropdown-menu,
 # form, input, label, select, separator, sheet, skeleton, table,
 # tabs, toast, tooltip, badge, avatar, calendar, popover
